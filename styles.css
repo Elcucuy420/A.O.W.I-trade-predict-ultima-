@@ -1,0 +1,6 @@
+body{font-family:sans-serif;background:#0a0b0e;color:#f3f5fa;margin:0;padding:0}
+header{padding:12px;background:#101217;text-align:center}
+label{display:block;margin:10px 0}
+button{background:#3b82f6;color:white;padding:10px 20px;border:none;border-radius:6px;cursor:pointer}
+#results{margin-top:20px;padding:12px;background:#1a1f2b;border-radius:6px}
+.card{padding:10px;border:1px solid #333;border-radius:6px;margin:6px 0;background:#111}

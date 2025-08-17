@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A.O.W.I Pro+ v8.7</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>A.O.W.I Pro+ v8.7</h1>
+  </header>
+  <main>
+    <label>Price: <input type="number" id="price" step="0.01"></label>
+    <label>ATR(14) H1: <input type="number" id="atr" step="0.01"></label>
+    <label>Bias:
+      <select id="bias">
+        <option value="long">Long</option>
+        <option value="short">Short</option>
+        <option value="neutral">Neutral</option>
+      </select>
+    </label>
+    <label>Posture:
+      <select id="posture">
+        <option value="classic">Classic+</option>
+        <option value="aggressive">Aggressive</option>
+        <option value="conservative">Conservative</option>
+      </select>
+    </label>
+    <button id="analyze">Analyze</button>
+
+    <div id="results"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
